@@ -1,0 +1,733 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Isis Ávila | Modelo Mirim</title>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=Montserrat:wght@200;300;400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ── NAVEGAÇÃO ── -->
+  <nav id="navbar">
+    <div class="nav-inner">
+      <div class="logo">
+        <span class="logo-name">Isis Ávila</span>
+        <span class="logo-sub">Modelo Mirim</span>
+      </div>
+      <button class="hamburger" id="hamburger" aria-label="Menu">
+        <span></span><span></span><span></span>
+      </button>
+      <ul class="nav-links" id="nav-links">
+        <li><a href="#hero">Início</a></li>
+        <li><a href="#sobre">Sobre</a></li>
+        <li><a href="#portfolio">Portfólio</a></li>
+        <li><a href="#galeria">Galeria</a></li>
+        <li><a href="#conquistas">Conquistas</a></li>
+        <li><a href="#contato">Contato</a></li>
+      </ul>
+      <button class="theme-toggle" id="theme-toggle" aria-label="Alternar tema">
+        <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+          <circle cx="12" cy="12" r="5"/><line x1="12" y1="1" x2="12" y2="3"/><line x1="12" y1="21" x2="12" y2="23"/>
+          <line x1="4.22" y1="4.22" x2="5.64" y2="5.64"/><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"/>
+          <line x1="1" y1="12" x2="3" y2="12"/><line x1="21" y1="12" x2="23" y2="12"/>
+          <line x1="4.22" y1="19.78" x2="5.64" y2="18.36"/><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"/>
+        </svg>
+        <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+          <path d="M21 12.79A9 9 0 1111.21 3 7 7 0 0021 12.79z"/>
+        </svg>
+      </button>
+    </div>
+  </nav>
+
+  <!-- ── HERO ── -->
+  <section id="hero">
+    <div class="hero-bg"></div>
+    <div class="hero-particles" id="particles"></div>
+    <div class="hero-content">
+      <p class="hero-eyebrow">Bem-vinda ao mundo de</p>
+      <h1 class="hero-title">
+        <span class="title-line">Isis</span>
+        <span class="title-line accent">Ávila</span>
+      </h1>
+      <p class="hero-subtitle">Modelo Mirim &nbsp;·&nbsp; Estilo &nbsp;·&nbsp; Elegância &nbsp;·&nbsp; Arte</p>
+      <div class="hero-cta">
+        <a href="#portfolio" class="btn btn-primary">Ver Portfólio</a>
+        <a href="#sobre" class="btn btn-ghost">Conheça-me</a>
+      </div>
+    </div>
+    <div class="scroll-indicator">
+      <div class="scroll-line"></div>
+      <span>Role para baixo</span>
+    </div>
+  </section>
+
+  <!-- ── STORIES ── -->
+  <section id="stories-section">
+    <div class="container">
+      <div class="stories-bar" id="stories-bar">
+        <!-- botão admin (visível só no modo admin) -->
+        <div class="story-add-item" id="story-add-item">
+          <button class="story-add-btn" id="story-add-btn" aria-label="Nova story">
+            <div class="story-add-ring">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/>
+              </svg>
+            </div>
+          </button>
+          <span class="story-label">Adicionar</span>
+        </div>
+        <!-- stories renderizados pelo JS -->
+        <div id="stories-track" class="stories-track"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── SOBRE ── -->
+  <section id="sobre">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Sobre</span>
+        <h2>Quem sou eu</h2>
+        <div class="divider"></div>
+      </div>
+      <div class="sobre-grid">
+        <div class="sobre-photo-wrap">
+          <div class="photo-frame">
+            <div class="photo-placeholder">
+              <div class="photo-icon">
+                <svg viewBox="0 0 80 80" fill="none" xmlns="http://www.w3.org/2000/svg">
+                  <circle cx="40" cy="28" r="18" stroke="url(#g1)" stroke-width="2"/>
+                  <path d="M8 72c0-17.673 14.327-32 32-32s32 14.327 32 32" stroke="url(#g1)" stroke-width="2" stroke-linecap="round"/>
+                  <defs>
+                    <linearGradient id="g1" x1="8" y1="8" x2="72" y2="72" gradientUnits="userSpaceOnUse">
+                      <stop stop-color="#c084fc"/>
+                      <stop offset="1" stop-color="#7c3aed"/>
+                    </linearGradient>
+                  </defs>
+                </svg>
+              </div>
+              <p>Sua foto aqui</p>
+            </div>
+            <div class="frame-corner tl"></div>
+            <div class="frame-corner tr"></div>
+            <div class="frame-corner bl"></div>
+            <div class="frame-corner br"></div>
+          </div>
+        </div>
+        <div class="sobre-text">
+          <h3>Olá! Eu sou a <span class="highlight">Isis Ávila</span></h3>
+          <p class="sobre-desc">
+            Apaixonada por moda, fotografia e arte desde pequena, encontrei na modelagem mirim
+            uma forma de expressar minha criatividade e personalidade única. Cada ensaio é uma
+            nova história para contar.
+          </p>
+          <p class="sobre-desc">
+            Com graça, autenticidade e muito amor pelo que faço, estou sempre em busca de novos
+            desafios e oportunidades para crescer no universo da moda.
+          </p>
+          <div class="stats-row">
+            <div class="stat">
+              <span class="stat-num" data-target="50">0</span><span class="stat-plus">+</span>
+              <span class="stat-label">Ensaios</span>
+            </div>
+            <div class="stat-divider"></div>
+            <div class="stat">
+              <span class="stat-num" data-target="12">0</span><span class="stat-plus">+</span>
+              <span class="stat-label">Marcas</span>
+            </div>
+            <div class="stat-divider"></div>
+            <div class="stat">
+              <span class="stat-num" data-target="5">0</span><span class="stat-plus">+</span>
+              <span class="stat-label">Anos</span>
+            </div>
+          </div>
+          <div class="tags-row">
+            <span class="tag">Moda</span>
+            <span class="tag">Fotografia</span>
+            <span class="tag">Passarela</span>
+            <span class="tag">Editorial</span>
+            <span class="tag">Comercial</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── PORTFOLIO ── -->
+  <section id="portfolio">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Trabalhos</span>
+        <h2>Portfólio</h2>
+        <div class="divider"></div>
+      </div>
+      <div class="filter-bar">
+        <button class="filter-btn active" data-filter="all">Todos</button>
+        <button class="filter-btn" data-filter="editorial">Editorial</button>
+        <button class="filter-btn" data-filter="passarela">Passarela</button>
+        <button class="filter-btn" data-filter="comercial">Comercial</button>
+      </div>
+      <div class="portfolio-grid" id="portfolio-grid">
+
+        <div class="portfolio-card" data-category="editorial">
+          <div class="card-img">
+            <div class="img-placeholder editorial">
+              <span>Editorial</span>
+              <small>Outono 2024</small>
+            </div>
+            <div class="card-overlay">
+              <div class="overlay-content">
+                <h4>Coleção Outono</h4>
+                <p>Editorial de moda</p>
+                <button class="btn-view" onclick="openModal(0)">Ver mais</button>
+              </div>
+            </div>
+          </div>
+          <div class="card-info">
+            <h4>Coleção Outono 2024</h4>
+            <span>Editorial</span>
+          </div>
+        </div>
+
+        <div class="portfolio-card" data-category="passarela">
+          <div class="card-img">
+            <div class="img-placeholder passarela">
+              <span>Passarela</span>
+              <small>Fashion Week Jr.</small>
+            </div>
+            <div class="card-overlay">
+              <div class="overlay-content">
+                <h4>Fashion Week Jr.</h4>
+                <p>Desfile oficial</p>
+                <button class="btn-view" onclick="openModal(1)">Ver mais</button>
+              </div>
+            </div>
+          </div>
+          <div class="card-info">
+            <h4>Fashion Week Jr. 2024</h4>
+            <span>Passarela</span>
+          </div>
+        </div>
+
+        <div class="portfolio-card" data-category="comercial">
+          <div class="card-img">
+            <div class="img-placeholder comercial">
+              <span>Comercial</span>
+              <small>Campanha Verão</small>
+            </div>
+            <div class="card-overlay">
+              <div class="overlay-content">
+                <h4>Campanha Verão</h4>
+                <p>Publicidade</p>
+                <button class="btn-view" onclick="openModal(2)">Ver mais</button>
+              </div>
+            </div>
+          </div>
+          <div class="card-info">
+            <h4>Campanha Verão 2025</h4>
+            <span>Comercial</span>
+          </div>
+        </div>
+
+        <div class="portfolio-card" data-category="editorial">
+          <div class="card-img">
+            <div class="img-placeholder editorial2">
+              <span>Editorial</span>
+              <small>Primavera 2025</small>
+            </div>
+            <div class="card-overlay">
+              <div class="overlay-content">
+                <h4>Coleção Primavera</h4>
+                <p>Editorial de moda</p>
+                <button class="btn-view" onclick="openModal(3)">Ver mais</button>
+              </div>
+            </div>
+          </div>
+          <div class="card-info">
+            <h4>Coleção Primavera 2025</h4>
+            <span>Editorial</span>
+          </div>
+        </div>
+
+        <div class="portfolio-card" data-category="comercial">
+          <div class="card-img">
+            <div class="img-placeholder comercial2">
+              <span>Comercial</span>
+              <small>Marca Premium</small>
+            </div>
+            <div class="card-overlay">
+              <div class="overlay-content">
+                <h4>Campanha Premium</h4>
+                <p>Publicidade</p>
+                <button class="btn-view" onclick="openModal(4)">Ver mais</button>
+              </div>
+            </div>
+          </div>
+          <div class="card-info">
+            <h4>Campanha Marca Premium</h4>
+            <span>Comercial</span>
+          </div>
+        </div>
+
+        <div class="portfolio-card" data-category="passarela">
+          <div class="card-img">
+            <div class="img-placeholder passarela2">
+              <span>Passarela</span>
+              <small>Gran Finale</small>
+            </div>
+            <div class="card-overlay">
+              <div class="overlay-content">
+                <h4>Gran Finale</h4>
+                <p>Desfile especial</p>
+                <button class="btn-view" onclick="openModal(5)">Ver mais</button>
+              </div>
+            </div>
+          </div>
+          <div class="card-info">
+            <h4>Gran Finale 2025</h4>
+            <span>Passarela</span>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ── GALERIA ── -->
+  <section id="galeria">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Momentos</span>
+        <h2>Galeria de Fotos</h2>
+        <div class="divider"></div>
+      </div>
+
+      <!-- Upload zone -->
+      <div class="gallery-upload-zone" id="gallery-drop-zone">
+        <input type="file" id="gallery-file-input" accept="image/*" multiple hidden />
+        <div class="upload-icon-wrap">
+          <svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.5">
+            <rect x="4" y="4" width="40" height="40" rx="8" stroke="url(#ug)"/>
+            <path d="M24 16v16M16 24l8-8 8 8" stroke="url(#ug)" stroke-linecap="round" stroke-linejoin="round"/>
+            <defs>
+              <linearGradient id="ug" x1="4" y1="4" x2="44" y2="44" gradientUnits="userSpaceOnUse">
+                <stop stop-color="#c084fc"/><stop offset="1" stop-color="#7c3aed"/>
+              </linearGradient>
+            </defs>
+          </svg>
+        </div>
+        <p class="upload-title">Arraste suas fotos aqui</p>
+        <p class="upload-sub">ou <button type="button" class="upload-select-btn" id="upload-trigger">clique para selecionar</button></p>
+        <p class="upload-hint">JPG, PNG, WEBP • Múltiplos arquivos aceitos</p>
+        <div class="upload-fields">
+          <input type="text" id="gallery-caption" class="upload-input" placeholder="Legenda (opcional)" maxlength="80" />
+          <select id="gallery-category" class="upload-select">
+            <option value="geral">Categoria: Geral</option>
+            <option value="ensaio">Ensaio</option>
+            <option value="bastidores">Bastidores</option>
+            <option value="evento">Evento</option>
+            <option value="moda">Moda</option>
+          </select>
+        </div>
+      </div>
+
+      <!-- Gallery filters -->
+      <div class="filter-bar gallery-filter-bar">
+        <button class="filter-btn active" data-gfilter="all">Todas</button>
+        <button class="filter-btn" data-gfilter="ensaio">Ensaio</button>
+        <button class="filter-btn" data-gfilter="bastidores">Bastidores</button>
+        <button class="filter-btn" data-gfilter="evento">Evento</button>
+        <button class="filter-btn" data-gfilter="moda">Moda</button>
+        <button class="filter-btn" data-gfilter="geral">Geral</button>
+      </div>
+
+      <!-- Gallery count -->
+      <div class="gallery-meta" id="gallery-meta"></div>
+
+      <!-- Gallery grid -->
+      <div class="gallery-grid" id="gallery-grid"></div>
+
+      <!-- Empty state -->
+      <div class="gallery-empty" id="gallery-empty">
+        <div class="gallery-empty-icon">
+          <svg viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="1.2">
+            <rect x="4" y="12" width="56" height="40" rx="6" stroke="url(#eg)"/>
+            <circle cx="22" cy="26" r="5" stroke="url(#eg)"/>
+            <path d="M4 40l14-12 10 10 8-8 14 14" stroke="url(#eg)" stroke-linecap="round" stroke-linejoin="round"/>
+            <defs>
+              <linearGradient id="eg" x1="4" y1="12" x2="60" y2="52" gradientUnits="userSpaceOnUse">
+                <stop stop-color="#c084fc"/><stop offset="1" stop-color="#7c3aed"/>
+              </linearGradient>
+            </defs>
+          </svg>
+        </div>
+        <h4>Nenhuma foto ainda</h4>
+        <p>Faça o upload das suas fotos acima para criar sua galeria personalizada.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── CONQUISTAS ── -->
+  <section id="conquistas">
+    <div class="conquistas-bg"></div>
+    <div class="container">
+      <div class="section-header light">
+        <span class="section-tag">Destaques</span>
+        <h2>Conquistas</h2>
+        <div class="divider"></div>
+      </div>
+      <div class="conquistas-grid">
+        <div class="conquista-card">
+          <div class="conquista-icon">🏆</div>
+          <h4>1º Lugar</h4>
+          <p>Concurso Modelo Mirim Regional 2024</p>
+        </div>
+        <div class="conquista-card">
+          <div class="conquista-icon">⭐</div>
+          <h4>Destaque do Ano</h4>
+          <p>Fashion Kids Brasil 2024</p>
+        </div>
+        <div class="conquista-card">
+          <div class="conquista-icon">💎</div>
+          <h4>Capa de Revista</h4>
+          <p>Mini Style Magazine — Ed. Especial</p>
+        </div>
+        <div class="conquista-card">
+          <div class="conquista-icon">🌟</div>
+          <h4>Embaixadora</h4>
+          <p>Marca infantil nacional 2025</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── POSTS / NOVIDADES ── -->
+  <section id="novidades">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Blog</span>
+        <h2>Novidades</h2>
+        <div class="divider"></div>
+      </div>
+      <div class="posts-grid">
+
+        <article class="post-card">
+          <div class="post-img post-img-1">
+            <span class="post-category">Bastidores</span>
+          </div>
+          <div class="post-body">
+            <span class="post-date">15 Jun 2026</span>
+            <h4>Nos bastidores do ensaio de verão</h4>
+            <p>Confira como foi a preparação para o nosso novo ensaio fotográfico de verão, com looks incríveis e muita diversão!</p>
+            <a href="#" class="post-link">Ler mais →</a>
+          </div>
+        </article>
+
+        <article class="post-card">
+          <div class="post-img post-img-2">
+            <span class="post-category">Moda</span>
+          </div>
+          <div class="post-body">
+            <span class="post-date">8 Jun 2026</span>
+            <h4>Tendências da moda infantil para 2026</h4>
+            <p>As principais tendências que estão bombando na moda mirim este ano e como usar cada uma delas com estilo.</p>
+            <a href="#" class="post-link">Ler mais →</a>
+          </div>
+        </article>
+
+        <article class="post-card">
+          <div class="post-img post-img-3">
+            <span class="post-category">Evento</span>
+          </div>
+          <div class="post-body">
+            <span class="post-date">1 Jun 2026</span>
+            <h4>Desfile no Fashion Week Jr. — emoção total!</h4>
+            <p>Reviva cada momento do maior evento de moda infantil do país. Foi uma experiência inesquecível para mim!</p>
+            <a href="#" class="post-link">Ler mais →</a>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ── CONTATO ── -->
+  <section id="contato">
+    <div class="contato-bg"></div>
+    <div class="container">
+      <div class="section-header light">
+        <span class="section-tag">Fale comigo</span>
+        <h2>Contato</h2>
+        <div class="divider"></div>
+      </div>
+      <div class="contato-grid">
+        <div class="contato-info">
+          <h3>Vamos trabalhar juntos?</h3>
+          <p>Para propostas comerciais, parcerias e agendamentos, entre em contato através dos canais abaixo ou pelo formulário.</p>
+          <div class="contact-items">
+            <div class="contact-item">
+              <div class="contact-icon">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                  <path d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"/>
+                </svg>
+              </div>
+              <div>
+                <span class="contact-label">E-mail</span>
+                <span class="contact-value">contato@isisavila.com</span>
+              </div>
+            </div>
+            <div class="contact-item">
+              <div class="contact-icon">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                  <rect x="2" y="2" width="20" height="20" rx="5" ry="5"/>
+                  <path d="M16 11.37A4 4 0 1112.63 8 4 4 0 0116 11.37z"/>
+                  <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/>
+                </svg>
+              </div>
+              <div>
+                <span class="contact-label">Instagram</span>
+                <span class="contact-value">@isisavila.model</span>
+              </div>
+            </div>
+            <div class="contact-item">
+              <div class="contact-icon">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                  <path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07A19.5 19.5 0 013.07 9.8a19.79 19.79 0 01-3.07-8.67A2 2 0 012 1h3a2 2 0 012 1.72c.127.96.361 1.903.7 2.81a2 2 0 01-.45 2.11L6.09 8.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0122 16.92z"/>
+                </svg>
+              </div>
+              <div>
+                <span class="contact-label">WhatsApp</span>
+                <span class="contact-value">(11) 99999-9999</span>
+              </div>
+            </div>
+          </div>
+        </div>
+        <form class="contato-form" onsubmit="submitForm(event)">
+          <div class="form-row">
+            <div class="form-group">
+              <label>Nome</label>
+              <input type="text" placeholder="Seu nome" required />
+            </div>
+            <div class="form-group">
+              <label>E-mail</label>
+              <input type="email" placeholder="seu@email.com" required />
+            </div>
+          </div>
+          <div class="form-group">
+            <label>Assunto</label>
+            <input type="text" placeholder="Proposta comercial, parceria…" required />
+          </div>
+          <div class="form-group">
+            <label>Mensagem</label>
+            <textarea rows="5" placeholder="Escreva sua mensagem…" required></textarea>
+          </div>
+          <button type="submit" class="btn btn-primary btn-full">Enviar Mensagem</button>
+          <div class="form-success" id="form-success">
+            Mensagem enviada com sucesso! Retornarei em breve. ✨
+          </div>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── FOOTER ── -->
+  <footer>
+    <div class="footer-inner">
+      <div class="footer-logo">
+        <span class="logo-name">Isis Ávila</span>
+        <span class="logo-sub">Modelo Mirim</span>
+      </div>
+      <p class="footer-copy">© 2026 Isis Ávila — Todos os direitos reservados.</p>
+      <button class="admin-trigger" id="admin-trigger" title="Acesso admin" aria-label="Admin">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+          <path d="M21 2l-2 2m-7.61 7.61a5.5 5.5 0 1 1-7.778 7.778 5.5 5.5 0 0 1 7.777-7.777zm0 0L15.5 7.5m0 0l3 3L22 7l-3-3m-3.5 3.5L19 4"/>
+        </svg>
+        <span class="admin-badge" id="admin-badge"></span>
+      </button>
+      <div class="footer-socials">
+        <a href="#" aria-label="Instagram" class="social-link">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+            <rect x="2" y="2" width="20" height="20" rx="5" ry="5"/>
+            <path d="M16 11.37A4 4 0 1112.63 8 4 4 0 0116 11.37z"/>
+            <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/>
+          </svg>
+        </a>
+        <a href="#" aria-label="TikTok" class="social-link">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+            <path d="M9 12a4 4 0 104 4V4a5 5 0 005 5"/>
+          </svg>
+        </a>
+        <a href="#" aria-label="YouTube" class="social-link">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+            <path d="M22.54 6.42a2.78 2.78 0 00-1.95-1.95C18.88 4 12 4 12 4s-6.88 0-8.59.47A2.78 2.78 0 001.46 6.42 29 29 0 001 12a29 29 0 00.46 5.58A2.78 2.78 0 003.41 19.53C5.12 20 12 20 12 20s6.88 0 8.59-.47a2.78 2.78 0 001.95-1.95A29 29 0 0023 12a29 29 0 00-.46-5.58z"/>
+            <polygon points="9.75 15.02 15.5 12 9.75 8.98 9.75 15.02"/>
+          </svg>
+        </a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ── STORY VIEWER ── -->
+  <div class="story-viewer" id="story-viewer">
+    <div class="story-progress-container" id="story-progress-bars"></div>
+    <div class="story-viewer-header">
+      <div class="story-profile-info">
+        <div class="story-profile-avatar">IA</div>
+        <div class="story-profile-text">
+          <span class="story-profile-name">Isis Ávila</span>
+          <span class="story-profile-time" id="story-viewer-time"></span>
+        </div>
+      </div>
+      <button class="story-viewer-close" id="story-viewer-close" aria-label="Fechar">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+      </button>
+    </div>
+    <div class="story-viewer-content" id="story-viewer-content">
+      <img id="story-viewer-img" src="" alt="" />
+      <div class="story-text-layer" id="story-text-layer"></div>
+    </div>
+    <div class="story-caption-bar" id="story-caption-bar">
+      <p id="story-viewer-caption"></p>
+    </div>
+    <button class="story-tap-zone story-tap-prev" id="story-tap-prev" aria-label="Anterior"></button>
+    <button class="story-tap-zone story-tap-next" id="story-tap-next" aria-label="Próxima"></button>
+  </div>
+
+  <!-- ── STORY CREATOR ── -->
+  <div class="story-creator-overlay" id="story-creator">
+    <div class="story-creator-modal">
+      <div class="creator-header">
+        <h3>Nova Story</h3>
+        <button class="creator-close" id="creator-close" aria-label="Fechar">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+        </button>
+      </div>
+      <div class="creator-tabs">
+        <button class="creator-tab active" data-ctab="foto">Foto</button>
+        <button class="creator-tab" data-ctab="texto">Texto</button>
+      </div>
+      <!-- painel foto -->
+      <div class="creator-panel" id="creator-foto-panel">
+        <input type="file" id="creator-file" accept="image/*" hidden />
+        <div class="creator-drop" id="creator-drop">
+          <div class="creator-drop-inner" id="creator-drop-inner">
+            <svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.5">
+              <rect x="4" y="4" width="40" height="40" rx="8"/>
+              <path d="M24 16v16M16 24l8-8 8 8" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+            <p>Clique ou arraste uma imagem</p>
+          </div>
+          <img id="creator-preview" alt="preview" />
+        </div>
+      </div>
+      <!-- painel texto -->
+      <div class="creator-panel" id="creator-texto-panel" style="display:none">
+        <textarea id="creator-text" placeholder="O que está acontecendo?…" maxlength="150" rows="4"></textarea>
+        <div class="creator-emoji-row" id="creator-emoji-row">
+          <button class="emoji-opt active" data-emoji="✨">✨</button>
+          <button class="emoji-opt" data-emoji="🌟">🌟</button>
+          <button class="emoji-opt" data-emoji="💜">💜</button>
+          <button class="emoji-opt" data-emoji="🎉">🎉</button>
+          <button class="emoji-opt" data-emoji="📸">📸</button>
+          <button class="emoji-opt" data-emoji="👑">👑</button>
+          <button class="emoji-opt emoji-none" data-emoji="">—</button>
+        </div>
+        <div class="creator-bg-grid" id="creator-bg-grid"></div>
+      </div>
+      <!-- campos comuns -->
+      <div class="creator-fields">
+        <input type="text" id="creator-caption" class="upload-input" placeholder="Legenda (opcional)" maxlength="100" />
+        <div class="creator-duration-row">
+          <span class="creator-field-label">Duração:</span>
+          <label class="dur-opt"><input type="radio" name="dur" value="5000" checked /> 5s</label>
+          <label class="dur-opt"><input type="radio" name="dur" value="8000" /> 8s</label>
+          <label class="dur-opt"><input type="radio" name="dur" value="12000" /> 12s</label>
+        </div>
+      </div>
+      <button class="btn btn-primary btn-full" id="creator-publish">Publicar Story</button>
+    </div>
+  </div>
+
+  <!-- ── ADMIN MODAL ── -->
+  <div class="admin-overlay" id="admin-overlay">
+    <div class="admin-modal-box">
+      <h3>Painel Admin</h3>
+      <p>Digite a senha para acessar o modo administrativo.</p>
+      <div class="admin-input-wrap">
+        <input type="password" id="admin-pass-input" placeholder="Senha" autocomplete="current-password" />
+        <button class="admin-pass-toggle" id="admin-pass-toggle" type="button" aria-label="Mostrar senha">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/><circle cx="12" cy="12" r="3"/></svg>
+        </button>
+      </div>
+      <p class="admin-error" id="admin-error"></p>
+      <div class="admin-modal-btns">
+        <button class="btn btn-ghost" id="admin-cancel">Cancelar</button>
+        <button class="btn btn-primary" id="admin-submit">Entrar</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- ── EDIT CAPTION MODAL ── -->
+  <div class="edit-caption-overlay" id="edit-caption-overlay">
+    <div class="edit-caption-box">
+      <h4>Editar Legenda</h4>
+      <input type="text" id="edit-caption-input" placeholder="Legenda da foto…" maxlength="80" />
+      <div class="edit-caption-char"><span id="edit-char-count">0</span>/80</div>
+      <div class="edit-caption-btns">
+        <button class="btn btn-ghost" id="edit-caption-cancel">Cancelar</button>
+        <button class="btn btn-primary" id="edit-caption-save">Salvar</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- ── GALLERY LIGHTBOX ── -->
+  <div class="gallery-lightbox" id="gallery-lightbox">
+    <button class="lb-close" id="lb-close" aria-label="Fechar">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+    </button>
+    <button class="lb-nav lb-prev" id="lb-prev" aria-label="Anterior">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="15 18 9 12 15 6"/></svg>
+    </button>
+    <button class="lb-nav lb-next" id="lb-next" aria-label="Próxima">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="9 18 15 12 9 6"/></svg>
+    </button>
+    <div class="lb-content" id="lb-content">
+      <img id="lb-img" src="" alt="" />
+    </div>
+    <div class="lb-bar">
+      <div class="lb-bar-inner">
+        <p id="lb-caption" class="lb-caption"></p>
+        <div class="lb-bar-right">
+          <span id="lb-cat" class="tag"></span>
+          <span id="lb-counter" class="lb-counter"></span>
+          <button class="lb-edit-btn" id="lb-edit" aria-label="Editar legenda">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M11 4H4a2 2 0 00-2 2v14a2 2 0 002 2h14a2 2 0 002-2v-7"/><path d="M18.5 2.5a2.121 2.121 0 013 3L12 15l-4 1 1-4 9.5-9.5z"/></svg>
+          </button>
+          <button class="lb-del-btn" id="lb-del" aria-label="Excluir foto">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><polyline points="3 6 5 6 21 6"/><path d="M19 6l-1 14a2 2 0 01-2 2H8a2 2 0 01-2-2L5 6"/><path d="M10 11v6M14 11v6"/><path d="M9 6V4a1 1 0 011-1h4a1 1 0 011 1v2"/></svg>
+          </button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ── MODAL ── -->
+  <div class="modal-overlay" id="modal-overlay" onclick="closeModal()">
+    <div class="modal-box" onclick="event.stopPropagation()">
+      <button class="modal-close" onclick="closeModal()">×</button>
+      <div class="modal-img-wrap">
+        <div class="modal-img-placeholder" id="modal-img"></div>
+      </div>
+      <div class="modal-info">
+        <h3 id="modal-title"></h3>
+        <p id="modal-desc"></p>
+        <span id="modal-cat" class="tag"></span>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
